@@ -6,7 +6,7 @@ PushPrime can be easily added to your project via gradle. Add the following line
 compile 'com.pushprime:pushprime:0.1'
 ```
 
-PushPrime Android SDK requires an API key, you can generate one easily by going to PushPrime.
+PushPrime Android SDK requires an API key, you can generate one easily by going to your [PushPrime dashboard](https://app.pushprime.com/websites).
 
 ![](https://pushprime-cdn.com/assets/wiki/ios_1.png)
 
