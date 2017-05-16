@@ -21,4 +21,4 @@ defaultConfig {
 
 ## Firebase Setup
 
-PushPrime Android SDK requires a Google/Firebase API key to be present in the application. In order to setup your Firebase parameters, please follow the instructions show at (https://firebase.google.com/docs/android/setup)[https://firebase.google.com/docs/android/setup]
+PushPrime Android SDK requires a Google/Firebase API key to be present in the application. In order to setup your Firebase parameters, please follow the instructions show at [https://firebase.google.com/docs/android/setup](https://firebase.google.com/docs/android/setup)
